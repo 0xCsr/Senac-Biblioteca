@@ -1,0 +1,8 @@
+Contas:
+admin	 - admin123
+joaos	 - joaos123
+mariao	 - mariao123
+carloss  - carloss123
+anap	 - anap123
+pedroc	 - pedroc123
+lucianam - lucianam123
